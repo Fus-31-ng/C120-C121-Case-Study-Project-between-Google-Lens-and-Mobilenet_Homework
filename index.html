@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+<title>Case Study Project Between Google Lens and Mobilenet</title>
+<style data-merge-styles="true"></style>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.js"></script>
+  <script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
+  <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+
+    <body>
+<center>
+  <ol>
+    <div class="container">
+
+    <h1>Google Lens vs MobileNet</h1>
+
+    <div class="test_image_and_result col-xs-12">
+
+        <div class="col-sm-4 col-xs-12">
+            <div class="card">
+                <h4>Test Image 1</h4>
+                <img src="earbuds.jpeg" class="img-responsive">
+            </div>
+        </div>
+
+        <div class="col-sm-4 col-xs-12">
+            <div class="card">
+                <h4>Test Image 2</h4>
+                <img src="correction tape.jpeg" class="img-responsive">
+            </div>
+        </div>
+
+        <div class="col-sm-4 col-xs-12">
+            <div class="card">
+                <h4>Test Image 3</h4>
+                <img src="pen.jpeg" class="img-responsive">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="test_image_and_result col-xs-12">
+
+        <div class="col-sm-4 col-xs-12">
+            <div class="card">
+                <h4>Test Image 4</h4>
+                <img src="rubik's cube.jpeg" class="img-responsive">
+            </div>
+        </div>
+
+        <div class="col-sm-4 col-xs-12">
+            <div class="card">
+                <h4>Test Image 5</h4>
+                <img src="binder clip.jpeg" class="img-responsive">
+            </div>
+        </div>
+
+        <div class="col-sm-4 col-xs-12">
+            <div class="card">
+                <h4>Test Image 6</h4>
+                <img src="calculator.jpeg" class="img-responsive">
+            </div>
+        </div>
+
+    </div>
+</div>
+    <div class="output-box" class="col-sm-4 col-xs-12">
+
+    <h3>Output on <b>GOOGLE LENS</b></h3>
+
+    <ol>
+        <li>Apple AirPods Pro MagSafe charging case</li>
+        <li>JOY High Quality Correction Tape</li>
+        <li>Deli NuSign Retractable Gel Pen (Model: NS576-BL)</li>
+        <li>3x3x3 speed cube puzzle toy</li>
+        <li>Black and silver metal binder clip</li>
+        <li>Casio fx-CG50 color graphing scientific calculator</li>
+    </ol>
+
+</div>
+
+<div class="output-box" class="col-sm-4 col-xs-12">
+
+    <h3>Output on <b>MobileNet Model</b></h3>
+
+    <ol>
+        <li>Toaster/Computer Mouse/Seatbelt</li>
+        <li>Speaker/Camera//Combination Lock or Spiral</li>
+        <li>Projector/Missile/Microphone/Vaccum Cleaner</li>
+        <li>Printer/Pinwheel/Christmas Stocking</li>
+        <li>Balloon/Spotlight/Spot</li>
+        <li>Mobile or Cellphone/Cathode-ray Oscilloscope/Hand-held or Pocket  Computer</li>
+    </ol>
+
+</div>
+<br>
+<div class="mini_result" class="col-xs-12"> <h4>Result - </h4> 
+    <hr> 
+    <h4>Google Lens is vastly more accurate than Mobilenet. I tested 6 images. For the calculator, I understand because my calculator does look like a phone, but the rest I do not. I think the most shocking were what Mobilenet thought the speed (Rubik's) Cube and binder clip were. What it says/claims these two to be is nothing close to what they actually are. Google Lens got each of the 6 objects right and Mobilenet got none right. So according to my case study, Google Lens is better and superior. </h4>
+
+
+</div>
+
+</center>
+<div class="copy_right_footer">
+    Rafayel Noman
+</div>
+ <script src="main.js"></script>
+    </body>
+</html>
